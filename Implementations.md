@@ -1,4 +1,10 @@
-# Decoders
+# FLAC playback hard- and software
+
+For a (non-exhaustive) list of playback hardware and software tested against [this set of FLAC test files](https://github.com/ietf-wg-cellar/flac-test-files) see [this page at the Hydrogenaud.io wiki](https://wiki.hydrogenaud.io/index.php?title=FLAC_decoder_testbench).
+
+# FLAC decoding libraries
+
+
 
 Name                                    | Programming language | License                | Container support   | Remarks
 :---------------------------------------|:---------------------|:-----------------------|:--------------------|:-------------------------
@@ -11,9 +17,9 @@ Name                                    | Programming language | License        
 [Claxon](https://github.com/ruuda/claxon)| Rust                | Apache 2.0             | FLAC, OGG, MP4      | No seeking support
 [Symphonia](https://github.com/pdeljanov/Symphonia) | Rust     | MPL 2.0                | FLAC, OGG, MKV, MP4 |
 
+# FLAC decoding library wrappers and language bindings
 
-
-# Decoder wrapper and language bindings
+This is a non-exhaustive list of wrappers available for the libraries listed in the previous section.
 
 Name                                                | Wraps       | Programming language | License      | Remarks
 :---------------------------------------------------|:------------|:---------------------|:-------------|:--------
@@ -24,3 +30,9 @@ Name                                                | Wraps       | Programming 
 [PyAV](https://github.com/PyAV-Org/PyAV)            | libavcodec  | Python               | 3-clause BSD |
 [pyFLAC](https://github.com/sonos/pyFLAC/)          | libFLAC     | Python               | Apache 2.0   |
 [pysndfile](https://pypi.org/project/pysndfile/)    | libFLAC     | Python               | LGPL         |
+
+# FLAC analysis tools
+* [`flac`](https://github.com/xiph/flac), tool usually bundled with libFLAC to encode from and decode to uncompressed file formats like WAV and AIFF. It also has an analysis mode to represent a FLAC file in human-readable form
+* [`metaflac`](https://github.com/xiph/flac), tool usually bundled with libFLAC to view and modify the file-level metadata of FLAC files
+* [`fq`](https://github.com/wader/fq), tool to help analyse a FLAC file (among other file formats) by representing it in human-readable form
+* [`flac.tcl`](https://github.com/wader/flac.tcl), tool that decodes a FLAC file with a very verbose human-readable analysis of it
