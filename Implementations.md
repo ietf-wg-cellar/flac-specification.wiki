@@ -4,8 +4,6 @@ For a (non-exhaustive) list of playback hardware and software tested against [th
 
 # FLAC decoding libraries
 
-
-
 Name                                    | Programming language | License                | Container support   | Remarks
 :---------------------------------------|:---------------------|:-----------------------|:--------------------|:-------------------------
 [libFLAC](https://github.com/xiph/flac) | C and C++            | 3-clause BSD           | FLAC, OGG           | Reference implementation
@@ -31,7 +29,16 @@ Name                                                | Wraps       | Programming 
 [pyFLAC](https://github.com/sonos/pyFLAC/)          | libFLAC     | Python               | Apache 2.0   |
 [pysndfile](https://pypi.org/project/pysndfile/)    | libFLAC     | Python               | LGPL         |
 
+# FLAC encoding libraries
+
+Name                                    | Programming language | License        | Container support   | Remarks                  | Limitations
+:---------------------------------------|:---------------------|:---------------|:--------------------|:-------------------------|:------
+[libFLAC](https://github.com/xiph/flac) | C and C++            | 3-clause BSD   | FLAC, OGG           | Reference implementation | <ul><li>At most 24 bits per sample<li>Produces only fixed blocksize streams<li>Using rice escape code is implemented but disabled<li>Sample rate limited to 655350Hz</ul>
+[libavcodec](https://ffmpeg.org/)       | C                    | LGPL           | FLAC, OGG, MKV, MP4 | Based on libflake        | <ul><li>At most 24 bits per sample<li>Produces only fixed blocksize streams<li>Using rice escape code is not implemented<li>Sample rate limited to 655350Hz<li>Does not mix verbatim, fixed predictor and linear predictor subframes in a stream</ul>
+[libflake](http://flake-enc.sourceforge.net/) | C              | LGPL           | FLAC                | First implementation of variable blocksize encoding, partly merged into libavcodec, development has stalled | <ul><li>At most 24 bits per sample<li>Using rice escape code is not implemented<li>Sample rate limited to 655350Hz<li>Does not mix verbatim, fixed predictor and linear predictor subframes in a stream</ul>
+
 # FLAC analysis tools
+
 * [`flac`](https://github.com/xiph/flac), tool usually bundled with libFLAC to encode from and decode to uncompressed file formats like WAV and AIFF. It also has an analysis mode to represent a FLAC file in human-readable form
 * [`metaflac`](https://github.com/xiph/flac), tool usually bundled with libFLAC to view and modify the file-level metadata of FLAC files
 * [`fq`](https://github.com/wader/fq), tool to help analyse a FLAC file (among other file formats) by representing it in human-readable form
