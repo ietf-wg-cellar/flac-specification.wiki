@@ -15,6 +15,14 @@ Name                                    | Programming language | License        
 [Claxon](https://github.com/ruuda/claxon)| Rust                | Apache 2.0             | FLAC, OGG, MP4      | No seeking support
 [Symphonia](https://github.com/pdeljanov/Symphonia) | Rust     | MPL 2.0                | FLAC, OGG, MKV, MP4 |
 
+# FLAC encoding libraries
+
+Name                                    | Programming language | License        | Container support   | Remarks                  | Limitations
+:---------------------------------------|:---------------------|:---------------|:--------------------|:-------------------------|:------
+[libFLAC](https://github.com/xiph/flac) | C and C++            | 3-clause BSD   | FLAC, OGG           | Reference implementation | <ul><li>At most 24 bits per sample<li>Produces only fixed blocksize streams<li>Using rice escape code is implemented but disabled<li>Sample rate limited to 655350Hz</ul>
+[libavcodec](https://ffmpeg.org/)       | C                    | LGPL           | FLAC, OGG, MKV, MP4 | Based on libflake        | <ul><li>At most 24 bits per sample<li>Produces only fixed blocksize streams<li>Using rice escape code is not implemented<li>Sample rate limited to 655350Hz<li>Does not mix verbatim, fixed predictor and linear predictor subframes in a stream</ul>
+[libflake](http://flake-enc.sourceforge.net/) | C              | LGPL           | FLAC                | First implementation of variable blocksize encoding, partly merged into libavcodec, development has stalled | <ul><li>At most 24 bits per sample<li>Using rice escape code is not implemented<li>Sample rate limited to 655350Hz<li>Does not mix verbatim, fixed predictor and linear predictor subframes in a stream</ul>
+
 # FLAC library wrappers and language bindings
 
 This is a non-exhaustive list of wrappers available for libraries capable of decoding and/or encoding from/to FLAC.
@@ -33,15 +41,7 @@ Name                                                | Wraps       | Programming 
 [pyFLAC](https://github.com/sonos/pyFLAC/)          | libFLAC     | Python               | Apache 2.0   |
 [pysndfile](https://pypi.org/project/pysndfile/)    | libFLAC     | Python               | LGPL         | wraps libFLAC through libsndfile
 [pyminiaudio](https://pypi.org/project/miniaudio/)  | dr_flac     | Python               | MIT          | decoding only 
-[libvlc](https://wiki.videolan.org/LibVLC/)         | libFLAC or libavcodec | [Many](https://wiki.videolan.org/LibVLC/#Language_.26_platform_bindings) | LGPL |
-
-# FLAC encoding libraries
-
-Name                                    | Programming language | License        | Container support   | Remarks                  | Limitations
-:---------------------------------------|:---------------------|:---------------|:--------------------|:-------------------------|:------
-[libFLAC](https://github.com/xiph/flac) | C and C++            | 3-clause BSD   | FLAC, OGG           | Reference implementation | <ul><li>At most 24 bits per sample<li>Produces only fixed blocksize streams<li>Using rice escape code is implemented but disabled<li>Sample rate limited to 655350Hz</ul>
-[libavcodec](https://ffmpeg.org/)       | C                    | LGPL           | FLAC, OGG, MKV, MP4 | Based on libflake        | <ul><li>At most 24 bits per sample<li>Produces only fixed blocksize streams<li>Using rice escape code is not implemented<li>Sample rate limited to 655350Hz<li>Does not mix verbatim, fixed predictor and linear predictor subframes in a stream</ul>
-[libflake](http://flake-enc.sourceforge.net/) | C              | LGPL           | FLAC                | First implementation of variable blocksize encoding, partly merged into libavcodec, development has stalled | <ul><li>At most 24 bits per sample<li>Using rice escape code is not implemented<li>Sample rate limited to 655350Hz<li>Does not mix verbatim, fixed predictor and linear predictor subframes in a stream</ul>
+[libvlc](https://wiki.videolan.org/LibVLC/)         | libFLAC or libavcodec | [C++, C#, Swift, Java, Python, Rust, Go](https://www.videolan.org/vlc/libvlc.html) | LGPL |
 
 # FLAC analysis tools
 
