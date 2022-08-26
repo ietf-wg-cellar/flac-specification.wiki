@@ -2,6 +2,8 @@
 
 For a (non-exhaustive) list of playback hardware and software tested against [this set of FLAC test files](https://github.com/ietf-wg-cellar/flac-test-files) see [this page at the Hydrogenaud.io wiki](https://wiki.hydrogenaud.io/index.php?title=FLAC_decoder_testbench).
 
+For of a list of web browsers capable of playing FLAC files, see [caniuse](https://caniuse.com/flac).
+
 # FLAC decoding libraries
 
 Name                                    | Programming language | License                | Container support   | Remarks
