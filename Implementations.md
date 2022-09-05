@@ -54,6 +54,16 @@ Name                                                | Wraps       | Programming 
 [pyminiaudio](https://pypi.org/project/miniaudio/)  | dr_flac     | Python               | MIT          | decoding only 
 [libvlc](https://wiki.videolan.org/LibVLC/)         | libFLAC or libavcodec | [C++, C#, Swift, Java, Python, Rust, Go](https://www.videolan.org/vlc/libvlc.html) | LGPL |
 
+# ICs or bare-metal capable FLAC decoder implementations
+
+Name                                                           | Remarks
+:--------------------------------------------------------------|:---------------------
+[libfoxenflac](https://github.com/astoeckel/libfoxenflac)      | C library capable of running on bare-metal (no runtime necessary)
+[ESP8266Audio](https://github.com/earlephilhower/ESP8266Audio) | Library for ESP8266, ESP32 and RP2040 chips
+[VS1053 and VS1063](https://www.vlsi.fi/en/products.html)      | FLAC decoder IC. 1053 with software plugin, 1063 without modification
+
+
+
 # FLAC analysis tools
 
 * [`flac`](https://github.com/xiph/flac), tool usually bundled with libFLAC to encode from and decode to uncompressed file formats like WAV and AIFF. It also has an analysis mode to represent a FLAC file in human-readable form
