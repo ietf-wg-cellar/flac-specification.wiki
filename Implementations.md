@@ -4,6 +4,15 @@ For a (non-exhaustive) list of playback hardware and software tested against [th
 
 For of a list of web browsers capable of playing FLAC files, see [caniuse](https://caniuse.com/flac).
 
+# Operating systems with FLAC supporting libraries built-in
+
+Name of library/SDK    | Operating system                    | Remarks
+:----------------------|:------------------------------------|:-----------------------
+Media Foundation       | Windows 10 and later, XBox          | Encoding and decoding, [details](https://docs.microsoft.com/en-us/windows/win32/medfound/audio-subtype-guids)
+Core Audio             | MacOS 10.15+, iOS 13+, others       | Encoding and decoding, [details](https://developer.apple.com/documentation/coremedia/cmformatdescription/mediasubtype/3242056-flac/)
+MediaPlayer<br/>MediaCodec<br/>MediaExtractor<br/>MediaRecorder<br/>ExoPlayer | Android | Decoding since 3.1, encoding since 4.1, FLAC-in-MP4 since 10, [details](https://developer.android.com/guide/topics/media/media-formats)
+libAudio               | SerenityOS                          | Decoding only, open-source implementation (BSD), [details](https://github.com/SerenityOS/serenity/blob/master/Userland/Libraries/LibAudio/FlacLoader.cpp)
+
 # FLAC decoding libraries
 
 Name                                    | Programming language | License                | Container support   | Remarks
