@@ -47,7 +47,7 @@ Name                                                | Wraps       | Programming 
 [ExoPlayer](https://github.com/google/ExoPlayer)    | libFLAC     | Java (Android)       | Apache 2.0   |
 [libflacjs](https://www.npmjs.com/package/libflacjs)| libFLAC     | Javascript/WASM      | MIT          |
 [libsndfile](https://juliahub.com/ui/Packages/LibSndFile/yIqel/2.4.0?page=0) | libFLAC | Julia | MIT    | wraps libFLAC through libsndfile
-[audioread](https://nl.mathworks.com/help/matlab/ref/audiowrite.html) and [audiowrite](https://www.mathworks.com/help/matlab/ref/audiowrite.html) | Unknown | MATLAB | N/A |
+[audioread](https://nl.mathworks.com/help/matlab/ref/audiowrite.html) and [audiowrite](https://www.mathworks.com/help/matlab/ref/audiowrite.html) | libFLAC | MATLAB | N/A |
 [PyAV](https://github.com/PyAV-Org/PyAV)            | libavcodec  | Python               | 3-clause BSD |
 [pyFLAC](https://github.com/sonos/pyFLAC/)          | libFLAC     | Python               | Apache 2.0   |
 [pysndfile](https://pypi.org/project/pysndfile/)    | libFLAC     | Python               | LGPL         | wraps libFLAC through libsndfile
