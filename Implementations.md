@@ -30,7 +30,7 @@ Name                                    | Programming language | License        
 
 Name                                    | Programming language | License        | Container support   | Remarks                  | Limitations
 :---------------------------------------|:---------------------|:---------------|:--------------------|:-------------------------|:------
-[libFLAC](https://github.com/xiph/flac) | C and C++            | 3-clause BSD   | FLAC, OGG           | Reference implementation | <ul><li>At most 24 bits per sample<li>Produces only fixed blocksize streams<li>Using rice escape code is implemented but disabled<li>Sample rate limited to 655350Hz</ul>
+[libFLAC](https://github.com/xiph/flac) | C and C++            | 3-clause BSD   | FLAC, OGG           | Reference implementation | <ul><li>Produces only fixed blocksize streams<li>Using rice escape code is implemented but disabled</ul>
 [libavcodec](https://ffmpeg.org/)       | C                    | LGPL           | FLAC, OGG, MKV, MP4 | Based on libflake        | <ul><li>At most 24 bits per sample<li>Produces only fixed blocksize streams<li>Using rice escape code is not implemented<li>Sample rate limited to 655350Hz<li>Does not mix verbatim, fixed predictor and linear predictor subframes in a stream</ul>
 [libflake](http://flake-enc.sourceforge.net/) | C              | LGPL           | FLAC                | First implementation of variable blocksize encoding, partly merged into libavcodec, development has stalled | <ul><li>At most 24 bits per sample<li>Using rice escape code is not implemented<li>Sample rate limited to 655350Hz<li>Does not mix verbatim, fixed predictor and linear predictor subframes in a stream</ul>
 
