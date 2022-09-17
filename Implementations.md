@@ -19,7 +19,7 @@ Name                                    | Programming language | License        
 :---------------------------------------|:---------------------|:-----------------------|:--------------------|:-------------------------
 [libFLAC](https://github.com/xiph/flac) | C and C++            | 3-clause BSD           | FLAC, OGG           | Reference implementation
 [libavcodec](https://ffmpeg.org/)       | C                    | LGPL                   | FLAC, OGG, MKV, MP4 | 
-[dr_flac](https://github.com/mackron/dr_libs) | C | public domain or MIT no attribution | FLAC, OGG, MP4      | Header-only library
+[dr_flac](https://github.com/mackron/dr_libs) | C | public domain or MIT no attribution | FLAC, OGG           | Header-only library
 [libfoxenflac](https://github.com/astoeckel/libfoxenflac) | C  | GPL 2.0                | FLAC                | Focus on low resource usage, embedded use
 [flac](https://github.com/mewkiz/flac)  | Go                   | Unlicense              | FLAC                |
 [FLAC-library-Java](https://github.com/nayuki/FLAC-library-Java) | Java | GPL 3.0       | FLAC                |
