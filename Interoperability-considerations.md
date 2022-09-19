@@ -1,0 +1,3 @@
+This page is meant as a companion to the interoperability considerations appendix in the FLAC specification. If anything changes or new insights are found considering interoperability with existing FLAC decoders, it will be added to this page.
+
+The is a (non-exhaustive) list of playback hardware and software tested against [this set of FLAC test files](https://github.com/ietf-wg-cellar/flac-test-files) at [the Hydrogenaud.io wiki](https://wiki.hydrogenaud.io/index.php?title=FLAC_decoder_testbench). The table on this page provides information which tested devices and software support which FLAC features. This might provide some insight into how widely certain features are supported.
