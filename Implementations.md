@@ -31,8 +31,9 @@ Name                                    | Programming language | License        
 Name                                    | Programming language | License        | Container support   | Remarks                  | Limitations
 :---------------------------------------|:---------------------|:---------------|:--------------------|:-------------------------|:------
 [libFLAC](https://github.com/xiph/flac) | C and C++            | 3-clause BSD   | FLAC, OGG           | Reference implementation | <ul><li>Produces only fixed blocksize streams<li>Using rice escape code is implemented but disabled</ul>
-[libavcodec](https://ffmpeg.org/)       | C                    | LGPL           | FLAC, OGG, MKV, MP4 | Based on libflake        | <ul><li>At most 24 bits per sample<li>Produces only fixed blocksize streams<li>Using rice escape code is not implemented<li>Sample rate limited to 655350Hz<li>Does not mix verbatim, fixed predictor and linear predictor subframes in a stream</ul>
+[libavcodec](https://ffmpeg.org/)       | C                    | LGPL           | FLAC, OGG, MKV, MP4 | Based on libflake        | <ul><li>Produces only fixed blocksize streams<li>Using rice escape code is not implemented<li>Does not mix verbatim, fixed predictor and linear predictor subframes in a stream</ul>
 [libflake](http://flake-enc.sourceforge.net/) | C              | LGPL           | FLAC                | First implementation of variable blocksize encoding, partly merged into libavcodec, development has stalled | <ul><li>At most 24 bits per sample<li>Using rice escape code is not implemented<li>Sample rate limited to 655350Hz<li>Does not mix verbatim, fixed predictor and linear predictor subframes in a stream</ul>
+[FLAC-library-Java](https://www.nayuki.io/page/flac-library-java) | Java | GPL  | FLAC                |                          | <ul><li>Rather slow</ul>
 
 # FLAC library wrappers and language bindings
 
@@ -45,6 +46,7 @@ Name                                                | Wraps       | Programming 
 [flac](https://hackage.haskell.org/package/flac)    | libFLAC     | Haskell              | 3-clause BSD |
 [hsndfile](https://hackage.haskell.org/package/hsndfile) | libFLAC | Haskell             | LGPL         | wraps libFLAC through libsndfile
 [ExoPlayer](https://github.com/google/ExoPlayer)    | libFLAC     | Java (Android)       | Apache 2.0   |
+[Klipspringer FLAC library](https://klipspringer.avadeaux.net/guide/flac-decoding/) | libFLAC| Java| GPL| 
 [libflacjs](https://www.npmjs.com/package/libflacjs)| libFLAC     | Javascript/WASM      | MIT          |
 [libsndfile](https://juliahub.com/ui/Packages/LibSndFile/yIqel/2.4.0?page=0) | libFLAC | Julia | MIT    | wraps libFLAC through libsndfile
 [audioread](https://nl.mathworks.com/help/matlab/ref/audiowrite.html) and [audiowrite](https://www.mathworks.com/help/matlab/ref/audiowrite.html) | libFLAC | MATLAB | N/A |
