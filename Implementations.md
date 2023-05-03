@@ -1,8 +1,9 @@
 # FLAC playback hard- and software
 
-For a (non-exhaustive) list of playback hardware and software tested against [this set of FLAC test files](https://github.com/ietf-wg-cellar/flac-test-files) see [this page at the Hydrogenaud.io wiki](https://wiki.hydrogenaud.io/index.php?title=FLAC_decoder_testbench).
-
-For of a list of web browsers capable of playing FLAC files, see [caniuse](https://caniuse.com/flac).
+- There is a quite extensive list of hardware vendors selling devices capable of playing back FLAC files [at the homepage of the FLAC project](https://xiph.org/flac/links.html).
+- For a (non-exhaustive) list of playback hardware and software tested against [this set of FLAC test files](https://github.com/ietf-wg-cellar/flac-test-files) see [this page at the Hydrogenaud.io wiki](https://wiki.hydrogenaud.io/index.php?title=FLAC_decoder_testbench).
+- For of a list of web browsers capable of playing FLAC files, see [caniuse](https://caniuse.com/flac).
+- As the list of devices and software would grow too large, the rest of this page only deals with decoder libraries, library wrappers, encoders and analysis tools.
 
 # Operating systems with FLAC supporting libraries built-in
 
@@ -26,7 +27,7 @@ Name                                    | Programming language | License        
 [Claxon](https://github.com/ruuda/claxon)| Rust                | Apache 2.0             | FLAC, OGG, MP4      | No seeking support
 [Symphonia](https://github.com/pdeljanov/Symphonia) | Rust     | MPL 2.0                | FLAC, OGG, MKV, MP4 |
 
-# FLAC encoding libraries
+# FLAC encoder implementations
 
 Name                                    | Programming language | License        | Container support   | Remarks                  | Limitations
 :---------------------------------------|:---------------------|:---------------|:--------------------|:-------------------------|:------
@@ -34,6 +35,7 @@ Name                                    | Programming language | License        
 [libavcodec](https://ffmpeg.org/)       | C                    | LGPL           | FLAC, OGG, MKV, MP4 | Based on libflake        | <ul><li>Produces only fixed blocksize streams<li>Using rice escape code is not implemented<li>Does not mix verbatim, fixed predictor and linear predictor subframes in a stream</ul>
 [libflake](http://flake-enc.sourceforge.net/) | C              | LGPL           | FLAC                | First implementation of variable blocksize encoding, partly merged into libavcodec, development has stalled | <ul><li>At most 24 bits per sample<li>Using rice escape code is not implemented<li>Sample rate limited to 655350Hz<li>Does not mix verbatim, fixed predictor and linear predictor subframes in a stream</ul>
 [FLAC-library-Java](https://www.nayuki.io/page/flac-library-java) | Java | GPL  | FLAC                |                          | <ul><li>Rather slow</ul>
+[FLACCL](https://github.com/gchudov/cuetools.net) | C#         | GPL            | FLAC                | Not a library, uses OpenCL acceleration | Not yet checked
 
 # FLAC library wrappers and language bindings
 
